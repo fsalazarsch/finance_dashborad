@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panel de Finanzas Personales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --bg-primary: 248 250 252; /* slate-50 */
+        --bg-secondary: 255 255 255; /* white */
+        --bg-tertiary: 241 245 249; /* slate-100 */
+        --bg-hover: 226 232 240; /* slate-200 */
+        --text-primary: 30 41 59; /* slate-800 */
+        --text-secondary: 71 85 105; /* slate-600 */
+        --text-tertiary: 100 116 139; /* slate-500 */
+        --border-color: 226 232 240; /* slate-200 */
+        --accent: 37 99 235; /* blue-600 */
+        --accent-hover: 30 64 175; /* blue-800 */
+        --accent-foreground: 255 255 255; /* white */
+        --ring-color: 59 130 246; /* blue-500 */
+      }
+      .dark {
+        --bg-primary: 15 23 42; /* slate-900 */
+        --bg-secondary: 30 41 59; /* slate-800 */
+        --bg-tertiary: 51 65 85; /* slate-700 */
+        --bg-hover: 71 85 105; /* slate-600 */
+        --text-primary: 248 250 252; /* slate-50 */
+        --text-secondary: 148 163 184; /* slate-400 */
+        --text-tertiary: 100 116 139; /* slate-500 */
+        --border-color: 51 65 85; /* slate-700 */
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'bg-primary': 'rgb(var(--bg-primary) / <alpha-value>)',
+              'bg-secondary': 'rgb(var(--bg-secondary) / <alpha-value>)',
+              'bg-tertiary': 'rgb(var(--bg-tertiary) / <alpha-value>)',
+              'bg-hover': 'rgb(var(--bg-hover) / <alpha-value>)',
+              'text-primary': 'rgb(var(--text-primary) / <alpha-value>)',
+              'text-secondary': 'rgb(var(--text-secondary) / <alpha-value>)',
+              'text-tertiary': 'rgb(var(--text-tertiary) / <alpha-value>)',
+              'border-color': 'rgb(var(--border-color) / <alpha-value>)',
+              'accent': 'rgb(var(--accent) / <alpha-value>)',
+              'accent-hover': 'rgb(var(--accent-hover) / <alpha-value>)',
+              'accent-foreground': 'rgb(var(--accent-foreground) / <alpha-value>)',
+              'ring-color': 'rgb(var(--ring-color) / <alpha-value>)',
+            },
+          },
+        },
+      };
+    </script>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://aistudiocdn.com/react@^19.2.0",
+          "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+          "react/": "https://aistudiocdn.com/react@^19.2.0/",
+          "recharts": "https://aistudiocdn.com/recharts@^3.4.1",
+          "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/package/xlsx.mjs"
+        }
+      }
+    </script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-bg-primary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
